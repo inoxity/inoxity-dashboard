@@ -1,10 +1,10 @@
-# Apple Health data
+# Health data
 
 Researchers can select supported Apple Health data types for read-only collection. The app never writes to Apple Health.
 
 ## Researcher choices
 
-The dashboard exposes supported identifiers grouped by research-friendly categories such as sleep, activity and fitness, heart and vitals, body measurements, hearing, environment, nutrition, mindfulness, reproductive health, and symptoms.
+The Dashboard exposes supported identifiers grouped by research-friendly categories such as sleep, activity and fitness, heart and vitals, body measurements, hearing, environment, nutrition, mindfulness, reproductive health, and symptoms.
 
 Researchers configure:
 
@@ -22,7 +22,7 @@ During onboarding, the participant sees the study rationale and Apple's permissi
 
 ## Collection and upload
 
-The app uses an anchored query per configured type. Initial collection reaches back the configured number of days, including before enrollment and before the study start date when applicable. Later foreground syncs query changes after the saved anchor. Study start and end dates are intended for study timing, access, and UI behavior; they do not shorten the configured historical backfill. The current implementation should not be treated as a guarantee that collection stops exactly at the configured end date. Uploads go directly to the verified Study Backend in bounded batches and are designed to retry idempotently.
+The app uses an anchored query per configured health data category. Initial collection reaches back the configured number of days, including before enrollment and before the study start date when applicable. Later foreground syncs query changes after the saved anchor. Study start and end dates are intended for study timing, access, and UI behavior; they do not shorten the configured historical backfill. The current implementation should not be treated as a guarantee that collection stops exactly at the configured end date. Uploads go directly to the verified Study Backend in bounded batches and are designed to retry idempotently.
 
 Each configured type has a dedicated table generated for that study. Samples include normalized values appropriate to their type plus timestamps and captured time-zone information.
 

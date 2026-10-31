@@ -4,9 +4,9 @@ A Study Backend is one independent Supabase project dedicated to exactly one stu
 
 ## Identity verification
 
-The project contains one `study_backend_metadata` row. Its backend UUID, stable study ID, expected study code, supported configuration schema version, and active state must agree with the Control Backend descriptor and study configuration.
+The project contains one `study_backend_metadata` row. Its backend UUID, stable study ID, expected study code, supported configuration schema version, and active state must agree with the [Control Backend](./control-backend.md) descriptor and study configuration.
 
-The iOS app verifies this identity after anonymous authentication. A mismatch is rejected to reduce the risk of routing participant data to the wrong project.
+The iOS app verifies this identity after anonymous authentication. A mismatch is rejected to reduce the risk of routing participant data to the wrong project. See also [Security architecture](./security.md).
 
 ## Access design
 

@@ -1,6 +1,6 @@
 # Tracking survey completion
 
-Inoxity always knows when a participant **starts** a survey, because the app opens it. It only knows when they **finish** if the survey tool sends them back to the app at the end. This page explains how that works and how to set it up in Qualtrics.
+Inoxity always knows when a participant **starts** a [survey](./surveys-and-reminders.md), because the app opens it. It only knows when they **finish** if the survey tool sends them back to the app at the end. This page explains how that works and how to set it up in Qualtrics.
 
 ## How it works
 
@@ -31,13 +31,13 @@ Turn it off only if your survey tool can't redirect to a URL at the end. With it
 
 Do this once for each survey.
 
-1. **Declare the fields.** Open **Survey flow** and click **Add a New Element Here → Embedded Data**. Move the element to the **very top**, above all questions. Add these four fields, exactly as written, and leave their values blank:
+1. **Declare the fields.** Open **Survey flow** and click **Add a New Element Here > Embedded Data**. Move the element to the **very top**, above all questions. Add these four fields, exactly as written, and leave their values blank:
 
     --8<-- "generated/surveys/embedded-data-fields.md"
 
     Qualtrics fills them in from the survey link automatically. Click **Apply**.
 
-2. **Redirect at the end.** Open **Survey options → End of survey** (or the **End of Survey** element in the survey flow), choose **Redirect to a URL**, and enter:
+2. **Redirect at the end.** Open **Survey options > End of survey** (or the **End of Survey** element in the survey flow), choose **Redirect to a URL**, and enter:
 
     --8<-- "generated/surveys/redirect-value.md"
 

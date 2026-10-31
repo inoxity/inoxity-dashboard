@@ -4,8 +4,8 @@ Inoxity uses a split-backend design so participant data can remain in infrastruc
 
 ## Data flow
 
-1. The participant submits a study code to the Control Backend.
-2. The Control Backend returns the versioned study configuration and public Study Backend descriptor.
+1. The participant submits a study code to the [Control Backend](./control-backend.md).
+2. The Control Backend returns the versioned [study configuration](../studies/study-configuration.md) and public [Study Backend](./study-backend.md) descriptor.
 3. The app authenticates anonymously with the Study Backend and verifies its identity.
 4. Enrollment and configured study data flow directly between the app and that Study Backend.
 

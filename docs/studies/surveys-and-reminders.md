@@ -23,7 +23,7 @@ Inoxity is platform-neutral: any survey provider can support basic launching whe
 
 When enabled, completion tracking depends on the external survey platform being able to redirect to the Inoxity callback URL. The survey system must be configured to return to that callback correctly. An opened event must exist before the matching completion can be uploaded.
 
-See [Tracking survey completion](survey-completion-tracking.md) for step-by-step Qualtrics setup and a browser test you can run without the app.
+See [Tracking survey completion](survey-completion-tracking.md) for a step-by-step Qualtrics setup and a browser test you can run without the app.
 
 ## Reminder types
 

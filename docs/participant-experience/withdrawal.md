@@ -4,7 +4,7 @@ The iOS app includes a participant withdrawal flow with two data choices.
 
 ## Keep existing data
 
-The app records the withdrawal request locally and attempts to send it to the Study Backend. When the backend acknowledges a keep-data request, it records the withdrawal and marks the enrollment withdrawn. Existing participant data remains, while new collection stops. If the participant later rejoins the study, the Study Backend reactivates that same enrollment, so their retained history stays attached.
+The app records the withdrawal request locally and attempts to send it to the [Study Backend](../data/study-backend.md). When the backend acknowledges a keep-data request, it records the withdrawal and marks the enrollment withdrawn. Existing participant data remains, while new collection stops. If the participant later rejoins the study, the Study Backend reactivates that same enrollment, so their retained history stays attached.
 
 ## Delete existing data
 
@@ -16,7 +16,7 @@ The app saves the withdrawal request locally before attempting backend synchroni
 
 ## Media-file deletion is best effort
 
-The backend returns the Storage paths associated with deleted `media_uploads` rows. After the database withdrawal succeeds, the current iOS client asks Supabase Storage to remove those paths. That second step is deliberately best effort: a network or Storage failure is ignored and does not reverse the completed database withdrawal.
+The backend returns the Storage paths associated with deleted `media_uploads` rows. After the database withdrawal succeeds, the current iOS client asks Supabase Storage to remove those paths. That second step is best effort: a network or Storage failure is ignored and does not reverse the completed database withdrawal.
 
 !!! warning
     A successful database withdrawal is not proof that every Storage object was removed. Research teams whose protocol promises deletion of uploaded media files need a reviewed verification and cleanup procedure for possible Storage failures.

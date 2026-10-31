@@ -1,12 +1,12 @@
 # Participant onboarding
 
-Onboarding is assembled from the current study configuration. Two studies can therefore present different sequences and request different information or permissions.
+Onboarding is assembled from the current [study configuration](../studies/study-configuration.md). Two studies can therefore present different sequences and request different information or permissions.
 
 ## Joining a study
 
 1. The participant opens the iOS app and enters the supplied study code.
-2. The app normalizes the code and asks the Control Backend to resolve it.
-3. The app authenticates anonymously with the returned Study Backend and verifies its identity.
+2. The app normalizes the code and asks the [Control Backend](../data/control-backend.md) to resolve it.
+3. The app authenticates anonymously with the returned [Study Backend](../data/control-backend.md) and verifies its identity.
 4. The participant completes configured onboarding steps.
 5. The app registers an active enrollment and opens the main study interface.
 

@@ -9,7 +9,7 @@ The Control Backend is the shared Inoxity Supabase project used by the dashboard
 - study ownership, collaborators, and invitations;
 - the public descriptor needed to route the app to a study-owned backend.
 
-The Data Backend descriptor is stored inside the study's configuration and includes a backend UUID, public Supabase URL, anon/publishable key, and environment.
+The [Study Backend](./study-backend.md) descriptor is stored inside the [study's configuration](../studies/study-configuration.md) and includes a backend UUID, public [Supabase](../administration/supabase-setup.md) URL, anon/publishable key, and environment.
 
 ## Participant-facing access
 

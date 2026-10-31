@@ -35,4 +35,4 @@ When enabled, the app collects participant wake and bed times. These can anchor 
 
 ## Start date
 
-Make the study's start-date mode clear in recruitment and onboarding materials. Enrollment, fixed-date, and participant-selected modes produce different interpretations of study day and completion timing.
+Make the study's start-date mode clear in recruitment and onboarding materials. Enrollment, fixed-date, and participant-selected modes produce different interpretations of study day and completion timing (see [Study configuration](../studies/study-configuration.md)).

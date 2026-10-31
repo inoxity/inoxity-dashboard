@@ -46,6 +46,18 @@ Associate Professor, Department of Communication and Cognitive Science Program, 
 
 </div>
 
+<div class="inoxity-feature-card" markdown>
+
+<img class="inoxity-team-photo" src="../images/team/elija-carpenter.jpg" alt="Elija Carpenter">
+
+<span class="inoxity-step">Undergraduate research assistant</span>
+
+<strong class="inoxity-feature-title">Elija Carpenter</strong>
+
+Undergraduate Research Assistant (Summer 2026 - Present). Class of 2029 at UC Davis, pursuing a Bachelor's of Science in Cognitive Science with minors in Mathematics and Computer Science. Under Rachael's mentorship, he is helping to edit, refine, and improve Inoxity before it is distributed for general use.
+
+</div>
+
 </div>
 
 ## Acknowledgements

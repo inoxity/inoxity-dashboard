@@ -4,11 +4,11 @@
 
 ## Researcher configuration
 
-The See My Data tab must be included in the configured visible tabs. The current app shows it only when HealthKit is enabled and at least one HealthKit identifier is selected.
+The See My Data tab must be included in the configured visible tabs. The current app shows it only when HealthKit is enabled and at least one HealthKit identifier is selected. See also [Health data](../studies/health-data.md)
 
 ## Separation from research uploads
 
-See My Data and Study Backend synchronization are separate pipelines:
+See My Data and [Study Backend](../data/study-backend.md) synchronization are separate pipelines:
 
 - summary cards query Apple Health locally;
 - the displayed summary cards are not uploaded as summary records;

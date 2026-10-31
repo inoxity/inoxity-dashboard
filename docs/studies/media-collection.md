@@ -17,9 +17,9 @@ Categories let a study separate requests such as “sleep environment” and “
 
 ## Participant experience
 
-The participant chooses an allowed photo or video, assigns a category, and—when required—enters the date the media represents. The app validates type, size, duration, category limits, and the study's active dates before upload.
+The participant chooses an allowed photo or video, assigns a category, and if required enters the date the media represents. The app validates type, size, duration, category limits, and the study's active dates before upload.
 
-Accepted files upload directly to the Study Backend's `user-uploads` Supabase Storage bucket. Metadata is then recorded in `media_uploads`. Storage paths are scoped to the authenticated participant by policy.
+Accepted files upload directly to the [Study Backend's](../data/study-backend.md) `user-uploads` [Supabase](../administration/supabase-setup.md) Storage bucket. Metadata is then recorded in `media_uploads`. Storage paths are scoped to the authenticated participant by policy.
 
 ## Limitations and governance
 

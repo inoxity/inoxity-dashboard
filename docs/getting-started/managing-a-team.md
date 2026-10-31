@@ -1,6 +1,6 @@
-# Managing a research team
+# Managing a team
 
-The dashboard lets a study owner invite collaborators and assign study-specific roles.
+The Researcher Dashboard lets a study owner invite collaborators and assign study-specific roles.
 
 ## Roles
 
@@ -17,7 +17,7 @@ Any accepted collaborator may remove themselves from the study.
 
 ## Invite a collaborator
 
-1. Open **Research Team**.
+1. Open the **Research Team** tab.
 2. Select the study.
 3. Enter the collaborator's email address and choose a role.
 4. Send the invitation.

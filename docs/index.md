@@ -4,7 +4,7 @@
 
 # Research with Inoxity
 
-Inoxity helps research teams configure an iOS study, invite collaborators, collect selected Apple Health data, schedule surveys and reminders, and optionally receive participant media—all while keeping each study's participant data in a Supabase project controlled by that research team.
+Inoxity helps research teams configure an iOS study, invite collaborators, collect selected Apple Health data, schedule surveys and reminders, and optionally receive participant media, all while keeping each study's participant data in a Supabase project controlled by that research team.
 
 [Start the researcher workflow](getting-started/researcher-workflow.md){ .md-button .md-button--primary }
 [Explore the architecture](getting-started/overview.md){ .md-button }
@@ -49,7 +49,7 @@ Activate the study, share its code, and let participants join through the iOS ap
 
 Inoxity is a research platform with two participant and researcher touchpoints:
 
-- The **Inoxity Dashboard** is where researchers create and manage studies.
+- The **Researcher Dashboard** is where researchers create and manage studies.
 - The **Inoxity iOS app** is where participants enter a study code, complete study-specific onboarding, and take part in configured activities.
 
 Behind those interfaces, an Inoxity-operated **Control Backend** resolves study codes and returns routing information. Each study uses a separate **Study Backend** owned by its research team for participant records and collected data.
@@ -61,11 +61,11 @@ Inoxity is intended for research teams running appropriately reviewed studies wi
 - configurable Apple Health data collection;
 - scheduled or windowed external/in-app surveys;
 - participant reminders;
-- optional photo or video collection;
+- photo or video collection;
 - study-specific onboarding, support information, FAQs, and completion messaging;
 - separation of participant data into a study-owned backend.
 
-Inoxity does not replace your research protocol, consent process, IRB or ethics review, data-governance plan, or institutional security review.
+All of this is customizable in an intuitive dashboard, so you can easily pick and choose what features you actually need for a given study. Inoxity does not replace your research protocol, consent process, IRB or ethics review, data-governance plan, or institutional security review.
 
 ## The researcher journey
 
@@ -77,18 +77,18 @@ Inoxity does not replace your research protocol, consent process, IRB or ethics 
 
 ## What participants experience
 
-A participant opens the iOS app and enters the code supplied by the research team. The app retrieves that study's current configuration, connects directly to its verified Study Backend, and presents only the onboarding steps and features the study enabled. Depending on the study, participants may enter an identifier, choose a start date, grant Apple Health or notification access, complete surveys, upload media, review local summaries in **See My Data**, or withdraw.
+A participant opens the iOS app and enters the code supplied by the research team. The app retrieves the corresponding study's current configuration, connects directly to its verified Study Backend, and presents only the onboarding steps and features the research team enabled for that study. Depending on the study's settings, participants may enter an identifier, choose a start date, grant Apple Health or notification access, complete surveys, upload media, review local summaries in **See My Data**, or withdraw.
 
-Participants do not create conventional email-and-password accounts in the app. Supabase anonymous authentication is used behind the scenes for participant operations. The Control Backend authentication service may create an anonymous technical account for study-code resolution, but it does not store that account as a study enrollment.
+Participants do not create conventional email-and-password accounts in the app. Supabase anonymous authentication is used behind the scenes for participant operations, which you can find more information about here: LINK. The Control Backend authentication service may create an anonymous technical account for study-code resolution, but it does not store that account as a study enrollment.
 
 ## Major components
 
-| Component | Role | Holds participant study data? |
+| Component | Role | What Data It Holds |
 | --- | --- | --- |
-| Researcher Dashboard | Creates studies, stores versioned configuration, manages collaborators, and generates Study Backend setup SQL | No |
-| Participant iOS app | Runs onboarding and configured study activities | Keeps local app state and pending sync data on the device |
-| Control Backend | Resolves study codes and supplies configuration/routing metadata; authentication may create an anonymous technical account | No enrollment records, participant identifiers, or collected study data |
-| Study Backend | Stores enrollment, survey events, configured HealthKit samples, media metadata/files, and withdrawal records | Yes; one separate Supabase project per study |
+| Researcher Dashboard | Creates studies, stores versioned configuration, manages collaborators, and generates Study Backend setup SQL | The study configuration and settings created by the research team, and a link to the Study Backend. No participant data. |
+| Participant iOS app | Runs onboarding and configured study activities | Keeps local app state and pending sync data on the device. No participant data, as it is all anonymously routed to the Study Backend. |
+| Control Backend | Resolves study codes and supplies configuration/routing metadata; authentication may create an anonymous technical account | Routing information for resolving study codes, researcher-management information. No participant data, though an anonymous technical account may be created for study code resolution. |
+| Study Backend | Stores enrollment, survey events, configured HealthKit samples, media metadata/files, and withdrawal records | All participant data, including participant enrollments, participant identifiers, and collected HealthKit, survey, media, or other participant data, is stored here in one separate Supabase project per study. The Study Backend, and thus participant data, is handled by the research team with the help of SQL scripts generated by the Researcher Dashboard while configuring a study. |
 
 ## New here?
 

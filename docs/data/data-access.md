@@ -10,7 +10,7 @@ Use the Supabase project associated with the study. Depending on enabled feature
 
 - `survey_events` records survey openings and completions, not answers collected by an external survey platform.
 - HealthKit records are normalized samples received by the app; later Apple Health deletions and corrections are not synchronized.
-- See My Data summaries are calculated locally and are not uploaded as summary records.
+- [See My Data](../participant-experience/see-my-data.md) summaries are calculated locally and are not uploaded as summary records.
 - Participant identifiers follow the study-defined format and may not be globally unique outside that study.
 - A withdrawal deletion audit can remain after participant rows are anonymized/deleted.
 
@@ -55,7 +55,7 @@ One row each time a participant opens a survey, and one when they complete it (i
 
 ### Apple Health sample tables
 
-Each Apple Health data type has its own table, such as `heart_rate_samples` or `sleep_samples`. They all share the same columns, except for the value column, which is named for what it measures (`bpm` for heart rate, `steps` for step count and so on). [Supported Apple Health data](../reference/supported-healthkit-data.md) lists every type's table and value column. Here is `heart_rate_samples` as an example:
+Each Apple Health data type has its own table, such as `heart_rate_samples` or `sleep_samples`. They all share the same columns, except for the value column, which is named for what it measures (`bpm` for heart rate, `steps` for step count and so on). [Supported Healthkit data](../reference/supported-healthkit-data.md) lists every type's table and value column. Here is `heart_rate_samples` as an example:
 
 --8<-- "generated/tables/heart_rate_samples.md"
 

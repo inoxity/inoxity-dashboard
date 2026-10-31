@@ -1,6 +1,6 @@
 # Study configuration
 
-The study configuration is the contract between the researcher dashboard and participant app. Researchers edit it through the wizard; the dashboard stores it as versioned JSON, and the iOS app decodes and validates it before use.
+The study configuration is the contract between the Researcher Dashboard and participant app. Researchers edit it through the wizard, the dashboard stores it as a versioned JSON, and the iOS app decodes and validates it before use.
 
 ## What researchers configure
 

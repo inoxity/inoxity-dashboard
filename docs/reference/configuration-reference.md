@@ -59,7 +59,7 @@ Click the numbered markers in each example for an explanation of that setting.
 
 --8<-- "generated/config/healthKit.md"
 
-1. The Apple Health data types to request. See [Supported Apple Health data](supported-healthkit-data.md) for every identifier and the table it's stored in.
+1. The Apple Health data types to request. See [Supported Healthkit data](supported-healthkit-data.md) for every identifier and the table it's stored in.
 2. How many days of existing Apple Health history to collect on the first sync, counting back from enrollment. `null` means the full history.
 
 ### surveys
@@ -98,7 +98,7 @@ Click the numbered markers in each example for an explanation of that setting.
 --8<-- "generated/config/dataBackend.md"
 
 1. Must be the same UUID as `backend_instance_id` in the Study Backend's `study_backend_metadata` table. See [Supabase setup](../administration/supabase-setup.md).
-2. The project's public anon (publishable) key. Never put the service-role key here.
+2. The project's public anon/publishable key. Never put the service-role/secret key here.
 
 ??? example "Full example configuration"
 

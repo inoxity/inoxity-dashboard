@@ -1,4 +1,4 @@
-# Supported Apple Health data
+# Supported Healthkit data
 
 The dashboard (configuration schema version {{ schema_version }}) and the current iOS app support the {{ healthkit_type_count }} Apple Health data types below. Availability still depends on the participant's device, iOS/HealthKit support, recorded data, and granted permission.
 

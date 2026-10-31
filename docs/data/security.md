@@ -9,7 +9,7 @@ Four terms come up throughout this page.
 | Term | What it means |
 |---|---|
 | **RPC** | "Remote procedure call." Instead of the app reading or writing a table directly, it asks the server to run *one specific, pre-written action*, like asking a bank teller instead of reaching into the vault yourself. |
-| **RLS** (row-level security) | A rule Postgres checks on *every row*, every time it's touched: a bouncer checking ID at each row, not just once at the front door. |
+| **RLS** (row-level security) | A rule Postgres checks on *every row*, every time it's touched, like a bouncer checking ID at each row instead of just once at the front door. |
 | **SECURITY DEFINER** | A function that runs with *its creator's* permissions, not the caller's. It's what lets the "bank teller" (the RPC) into the vault, even though the customer calling it can't get in on their own. |
 | **Anon key** | A public key any client can hold. It says *who's asking*, not what they're allowed to do. Holding it grants nothing by itself; RLS and RPC permissions decide the rest. |
 
@@ -86,7 +86,7 @@ Row-level security is the "every row checks ID" rule from the key terms. It cove
 | Control | `profiles` | select / update / insert | Owner only: `auth.uid() = id` |
 | Control | `studies` | select | Owner, or any collaborator (viewer role or higher) |
 | Control | `studies` | update | Owner, or a collaborator with editor role or higher. `owner_id` is excluded from what editors can update (see section 4). |
-| Control | `studies` | delete | Owner only; stricter than update on purpose |
+| Control | `studies` | delete | Owner only |
 | Control | `study_collaborators` | select / insert / update / delete | Your own row, or admin role or higher on the study. A pending invite is visible to the invited email address. |
 | Study | `participants` | select | Own row: `auth_user_id = auth.uid()` |
 | Study | `study_enrollments` | select | Own enrollment only |
@@ -95,7 +95,7 @@ Row-level security is the "every row checks ID" rule from the key terms. It cove
 
 ## 3. Everything else: no policy at all
 
-Survey events, every Apple Health sample table, and upload records have **no** client-readable RLS policies at all. The door is simply locked: no bouncer, no exceptions. The only way in is an **RPC**, a specific, pre-written function the app is allowed to call. Each one is marked `security definer`, so it runs with the *function's* permissions rather than the caller's: the teller can open the vault even though the customer at the counter can't.
+Survey events, every Apple Health sample table, and upload records have **no** client-readable RLS policies at all. The only way in is an **RPC**, a specific, pre-written function the app is allowed to call. Each one is marked `security definer`, so it runs with the *function's* permissions rather than the caller's: the teller can open the vault even though the customer at the counter can't.
 
 ```sql
 -- The shape shared by every write path in the Study Backend
@@ -134,7 +134,7 @@ Roughly twenty of these functions exist across both backends, and every one foll
 
 ## 4. Defense in depth
 
-Four specific decisions beyond "RLS exists".
+There are four specific decisions beyond just checking that RLS exists.
 
 **Ownership can't be patched in.** *In plain terms: an editor could otherwise slip "make me the owner" into an edit that would technically pass the ID check.* RLS's `with check` alone would let an editor collaborator set `owner_id` to themselves. A separate, independent column-level permission leaves that one column out of what editors can update at all, so no row contents can talk their way around it. Ownership changes only through `transfer_study_ownership()`.
 

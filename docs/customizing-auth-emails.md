@@ -1,6 +1,6 @@
 # Customizing the Supabase auth emails
 
-Supabase Auth email templates aren't stored in this repo — there's no
+Supabase Auth email templates aren't stored in this repo, there's no
 `supabase/config.toml` with a `[auth.email.template.*]` section, so these
 templates only live in the Supabase Dashboard for whichever project is
 currently active. This doc is the version-controlled copy of what should
@@ -58,7 +58,7 @@ Resend account, from `send.inoxity.org`.
 
 ## 2. Invite user
 
-Used when Supabase's own `auth.admin.inviteUserByEmail` is triggered — not
+Used when Supabase's own `auth.admin.inviteUserByEmail` is triggered, which is not
 the same as the Research Team feature's own invite emails, which go
 through Resend directly (see [`src/lib/email.ts`](../src/lib/email.ts)).
 This template only applies if the Supabase-native invite path is ever used
@@ -222,5 +222,5 @@ address), `{{ .OldEmail }}`, `{{ .Data }}`, `{{ .SiteURL }}`.
 </div>
 ```
 
-No button/link on this one, deliberately — it's purely informational, so
+No button/link on this one. It's purely informational, so
 there's nothing that can break regardless of domain changes.
