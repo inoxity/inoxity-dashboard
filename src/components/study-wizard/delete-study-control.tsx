@@ -33,7 +33,7 @@ export function DeleteStudyControl({ studyId, isActive }: { studyId: string; isA
           <DialogDescription>
             {isActive
               ? "Deactivate this study first — an active study can't be deleted."
-              : "This permanently deletes the study and its team roster. It can't be undone. Participant data in your team's own Data Backend is not affected."}
+              : "This permanently deletes the study and its team roster. It can't be undone. Participant data in your team's own Study Backend is not affected."}
           </DialogDescription>
         </DialogHeader>
         <form action={formAction} className="flex flex-col gap-3">

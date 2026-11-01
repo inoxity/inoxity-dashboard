@@ -37,7 +37,7 @@ export function StepPermissions() {
             <SwitchField
               name="healthKit.includeCharacteristics"
               label="Also request biological sex, blood type, date of birth, skin type, and wheelchair use"
-              description="These are one-time facts (not an ongoing data stream), read once and synced to this study's own Data Backend as a single record per participant — not a growing time series like the data types above. Off by default; only turn this on if your study's consent materials specifically disclose collecting these."
+              description="These are one-time facts (not an ongoing data stream), read once and synced to this study's own Study Backend as a single record per participant — not a growing time series like the data types above. Off by default; only turn this on if your study's consent materials specifically disclose collecting these."
             />
             <NullableNumberField
               name="healthKit.backfillDays"

@@ -130,7 +130,7 @@ export function StepBackend() {
               />
               <div className="flex flex-col gap-0.5">
                 <FieldLabel htmlFor="dataBackend.enabled" className="border-0 p-0">
-                  This study has a Data Backend
+                  This study has a Study Backend
                 </FieldLabel>
                 <FieldDescription>
                   A dedicated Supabase project for this study&apos;s participant data.
@@ -140,7 +140,7 @@ export function StepBackend() {
             <Dialog open={confirmDisableOpen} onOpenChange={setConfirmDisableOpen}>
               <DialogContent>
                 <DialogHeader>
-                  <DialogTitle>Disable Data Backend?</DialogTitle>
+                  <DialogTitle>Disable Study Backend?</DialogTitle>
                   <DialogDescription>
                     This study won&apos;t be activatable until you turn it back on. Your saved backend ID,
                     project URL, and anon key are kept as-is — not deleted — so you won&apos;t have to

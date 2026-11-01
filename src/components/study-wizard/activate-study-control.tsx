@@ -20,7 +20,7 @@ import { Alert, AlertDescription } from "@/components/ui/alert";
 
 // `warnings` come from checkActivationReadiness on the study page, so they're visible before
 // confirming. Blockers come back from setStudyActive itself (the server is the authority), which
-// also runs the live Data Backend check.
+// also runs the live Study Backend check.
 export function ActivateStudyControl({
   studyId,
   isActive,
@@ -64,7 +64,7 @@ export function ActivateStudyControl({
           <DialogDescription>
             {isActive && !activated
               ? "Participants will no longer be able to fetch this study's configuration."
-              : "Before activating, Inoxity checks the study the same way the app does when a participant enrolls, and tests the connection to your Data Backend. The test leaves one empty anonymous user in your Supabase project's Authentication list."}
+              : "Before activating, Inoxity checks the study the same way the app does when a participant enrolls, and tests the connection to your Study Backend. The test leaves one empty anonymous user in your Supabase project's Authentication list."}
           </DialogDescription>
         </DialogHeader>
         {activated ? (

@@ -34,7 +34,7 @@ function IssueGroup({ issues, tone }: { issues: ActivationIssue[]; tone: "blocke
 }
 
 // Blockers ("must fix") and warnings ("check this") from checkActivationReadiness or the live
-// Data Backend check, grouped by the wizard step where each one gets fixed.
+// Study Backend check, grouped by the wizard step where each one gets fixed.
 export function ActivationChecklist({
   blockers,
   warnings,

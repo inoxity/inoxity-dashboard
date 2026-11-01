@@ -32,7 +32,7 @@ export function StepReview() {
         <ActivationChecklist
           blockers={readiness.blockers}
           warnings={readiness.warnings}
-          readyMessage="No problems found. Your Data Backend connection will also be tested when you click Activate."
+          readyMessage="No problems found. Your Study Backend connection will also be tested when you click Activate."
         />
       </div>
       <Tabs defaultValue="summary">

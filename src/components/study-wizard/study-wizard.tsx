@@ -106,7 +106,7 @@ export function StudyWizard({
         ["support", "faqs", "completion"],
       ),
       rhfStep(
-        "Data Backend",
+        "Study Backend",
         "Link your team's own Supabase project where this study's participant data will actually be stored.",
         StepBackend,
         ["dataBackend"],
