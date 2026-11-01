@@ -49,7 +49,7 @@ A typical order:
 
 1. Get your protocol and materials approved.
 2. [Create your account](creating-an-account.md) and [a draft study](creating-a-study.md).
-3. Create the study's [Supabase project](../administration/supabase_setup.md), run the two setup files, and link it on the **Data Backend** step. Use **Test connection** to check it.
+3. Create the study's [Supabase project](../administration/supabase-setup.md), run the two setup files, and link it on the **Data Backend** step. Use **Test connection** to check it.
 4. Use the **Ready to activate?** checklist to fix anything the app would reject.
 5. Pilot the study yourself on a physical iPhone, with a test participant ID.
 6. Activate the study and share its code with participants.
