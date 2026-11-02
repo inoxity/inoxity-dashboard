@@ -3,7 +3,12 @@ site_description: Researcher guide for configuring and operating Inoxity studies
 site_url: https://inoxity.readthedocs.io/
 repo_url: https://github.com/inoxity/inoxity-dashboard
 repo_name: inoxity/inoxity-dashboard
-copyright: 'Copyright &copy; 2026 Rachael Kee and Laasya Madgula · <a href="https://inoxity.readthedocs.io/en/latest/license/">BSD 3-Clause License</a>'
+copyright: >-
+  <span>Copyright &copy; 2026 Rachael Kee and Laasya Madgula · <a href="https://inoxity.readthedocs.io/en/latest/license/">BSD 3-Clause License</a></span>
+  <span class="inoxity-footer-actions">
+  <a class="inoxity-footer-link" href="https://inoxity.org"><img src="https://inoxity.readthedocs.io/en/latest/images/inoxity-mark.png" alt="" width="24" height="24">Dashboard</a>
+  <a class="inoxity-footer-link" href="https://github.com/inoxity" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>GitHub</a>
+  </span>
 docs_dir: docs
 exclude_docs: |
   /customizing-auth-emails.md
