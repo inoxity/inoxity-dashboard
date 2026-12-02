@@ -2,7 +2,7 @@
 
 Inoxity is open source under the **BSD 3-Clause License**.
 
-Copyright (c) 2026, Rachael Kee and Laasya Madgula.
+Copyright © 2026 Rachael Kee, Laasya Madgula, and the Inoxity contributors.
 
 The code lives in two repositories, each with the same license:
 
@@ -14,7 +14,7 @@ The code lives in two repositories, each with the same license:
 ```text
 BSD 3-Clause License
 
-Copyright (c) 2026, Rachael Kee and Laasya Madgula
+Copyright © 2026 Rachael Kee, Laasya Madgula, and the Inoxity contributors
 
 Redistribution and use in source and binary forms, with or without
 modification, are permitted provided that the following conditions are met:

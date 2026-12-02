@@ -55,7 +55,7 @@ mkdocs serve
 
 ### License
 
-Copyright (c) 2026, Rachael Kee and Laasya Madgula. This project is licensed under the [BSD 3-Clause License](LICENSE). See the [LICENSE](LICENSE) file for full terms.
+Copyright © 2026 Rachael Kee, Laasya Madgula, and the Inoxity contributors. This project is licensed under the [BSD 3-Clause License](LICENSE). See the [LICENSE](LICENSE) file for full terms.
 
 ---
 
