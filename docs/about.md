@@ -76,7 +76,7 @@ Those who contribute to the ongoing development of Inoxity via GitHub will be re
 
 ## License
 
-Inoxity's source code is open source under the [BSD 3-Clause License](license.md), copyright (c) 2026 Rachael Kee and Laasya Madgula. The code lives in two repositories: [inoxity-dashboard](https://github.com/inoxity/inoxity-dashboard) (the Researcher Dashboard and these docs) and [inoxity-app](https://github.com/inoxity/inoxity-app) (the participant iPhone app).
+Inoxity's source code is open source under the [BSD 3-Clause License](license.md), copyright © 2026 Rachael Kee, Laasya Madgula, and the Inoxity contributors. The code lives in two repositories: [inoxity-dashboard](https://github.com/inoxity/inoxity-dashboard) (the Researcher Dashboard and these docs) and [inoxity-app](https://github.com/inoxity/inoxity-app) (the participant iPhone app).
 
 ## Contact
 

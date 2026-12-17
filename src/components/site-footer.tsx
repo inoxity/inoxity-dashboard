@@ -32,7 +32,7 @@ export function SiteFooter() {
           </a>
         </div>
         <p className="w-full text-xs">
-          © 2026 Rachael Kee and Laasya Madgula ·{" "}
+          Copyright © 2026 Rachael Kee, Laasya Madgula, and the Inoxity contributors ·{" "}
           <a
             href="https://inoxity.readthedocs.io/en/latest/license/"
             target="_blank"
